@@ -14,13 +14,60 @@ background-image:url("img_tree.png");
 background-repeat:no-repeat;
 background-position:right top;
 
-  
+  }
+
+  h1{
+    /* border-style:solid;
+   border-style: dotted;
+border-style: dashed;
+border-style: solid;
+border-style: double;
+border-style: groove;
+border-style: ridge;
+border-style: inset;
+border-style: outset;
+border-style: none;
+border-style: hidden; */
+border-style: dotted dashed solid double;
+  border-style: solid;
+  border-color: #ff0000; /* red */
 }
+ 
 </style>
 </head>
 
 <h1>CSS Background</h1>
 <p>A background color and a background image can be set together. The color shows where the image does not cover.</p>
+<style>
+p.solid {
+  border-style:solid;
+}
+
+p.dashed {
+  border-style:dashed;
+}
+
+p.thick {
+  border:3px solid red;
+}
+
+p.rounded {
+ border-style:solid;
+border-radius:5px;
+}
+p {
+  margin-top: 50px;
+  margin-bottom: 30px;
+}
+</style>
+</head>
+<body>
+
+<p class="solid">A solid border.</p>
+<p class="dashed">A dashed border.</p>
+<p class="thick">A thick red border.</p>
+<p class="rounded">A rounded border.</p>
+</style>
 
 </body>
 </html>
